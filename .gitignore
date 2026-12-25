@@ -1,0 +1,24 @@
+﻿# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Raw AIS data (~5.6 GB) - download it, see README. data/processed/ is small and kept in git.
+data/raw/
+*.zip
+
+# IDE / tool caches
+.idea/
+.ruff_cache/
+.ipynb_checkpoints/.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.csv
+*.zip
+household_power_consumption.txt
