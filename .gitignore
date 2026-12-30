@@ -9,7 +9,6 @@ wheels/
 # Virtual environments
 .venv
 
-# Raw AIS data (~5.6 GB) - download it, see README. data/processed/ is small and kept in git.
 data/raw/
 *.zip
 

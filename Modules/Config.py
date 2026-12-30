@@ -1,1 +1,1 @@
-﻿DATA_PATH = "../Data/Raw/data.csv"
+﻿DATA_PATH = "../Data/Raw/household_power_consumption.txt"
